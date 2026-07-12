@@ -36,7 +36,7 @@ This project implements rigorous Unit Testing using **JUnit 4** and **MockK**.
      * app/src/test/java/com/example/gweather/ui/dashboard/DashboardViewModelTest.kt
 
 # ⚙️ Setup Instructions
-1. Clone the Repository: `git clone https://github.com/[Your-Username]/GWheather.git`
+1. Clone the Repository: `git clone https://github.com/[Your-Username]/GWeather.git`
 2. API Key:
    * Obtain a free API key from OpenWeatherMap.
    * Paste your key into `WeatherRepository.kt`- (YOUR_API_KEY_HERE).
